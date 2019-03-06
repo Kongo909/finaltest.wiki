@@ -1,0 +1,1 @@
+We’re thrilled to share this guest post by Brian Henson about his father—puppeteer, director and producer Jim Henson, best known as the creator of the Muppets. For the next 36 hours, we’re honoring Jim’s birthday on our homepage with a special doodle created in tandem withThe Jim Henson Company. -Ed.
